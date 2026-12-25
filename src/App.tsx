@@ -165,7 +165,7 @@ export function App() {
           </section>
         </div>
       </main>
-      <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. A simulation with made-up traders and prices. <a href="https://github.com/abhigyanchaturvedi02/depthfield">Source</a></footer>
+      <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. A simulation with made-up traders and prices. <a href="https://github.com/abhigyanchaturvedi02/depthfield">Source</a> · <a href="privacy/">Privacy</a></footer>
     </>
   );
 }
