@@ -2,7 +2,7 @@
    Leave ADSENSE_CLIENT empty until AdSense approves the site. While it's empty,
    this file does nothing: no Google code loads and no ad space appears. */
 (function () {
-  var ADSENSE_CLIENT = ""; // like "ca-pub-1234567890123456"
+  var ADSENSE_CLIENT = "ca-pub-1842409043275755"; // like "ca-pub-1234567890123456"
   var SLOTS = { main: "" }; // slot IDs from AdSense, Ads, By ad unit
   if (!/^ca-pub-\d{10,20}$/.test(ADSENSE_CLIENT)) return;
   document.documentElement.classList.add("ads-on");
